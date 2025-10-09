@@ -1,0 +1,446 @@
+[17:28:24] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.8+9-Ubuntu-0ubuntu124.04.1; Ubuntu null) on Linux 6.8.0-1030-azure (amd64)
+[17:28:24] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.1-57-master@b483da4 (2024-09-01T18:09:05Z) for Minecraft 1.21.1
+[17:28:24] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[17:28:27] [Paper Plugin Remapper Thread - 0/INFO]: [PluginRemapper] Remapping plugin 'plugins/multiverse-core-5.3.0.jar'...
+[17:28:31] [Paper Plugin Remapper Thread - 0/INFO]: [PluginRemapper] Done remapping plugin 'plugins/multiverse-core-5.3.0.jar' in 4078ms.
+[17:28:32] [ServerMain/INFO]: [PluginInitializerManager] Initialized 22 plugins
+[17:28:32] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - SuperEnchants (2.6.1)
+[17:28:32] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (21):
+ - AxVaults (2.9.4), CustomEnchantments3 (1.2.0-lite), Drugs (1.0), InstantRestock (2.4.4), InvSeePlusPlus (0.30.10), MilEnchants (1.0-SNAPSHOT), Multiverse-Core (5.3.0), NametagEdit (4.5.23), PlaceholderAPI (2.11.6), PlayerKits2 (1.19.1), ProtectionStones (2.10.5), RealMines (1.8.7), SetHome (0.1), SimplePlayerFreeze (2.1.0), SimpleScore (4.0.1), Sit (1.7.1), TerraformGenerator (24.1.0), UltimateTeams (4.6.2), Vault (1.7.3-b131), WorldEdit (7.3.8+6939-7d32b45), WorldGuard (7.0.14+2339-43997ec)
+[17:28:41] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Blindness' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'HealthSteal' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Bleed' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Lightning' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Teleport' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Jetpack' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Explosive' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Excavator' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Autosmelt' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Freeze' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Confusion' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Multishoot' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Dash' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Bloodlust' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Shockwave' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Veinminer' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'XPBoost' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Enlightened' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'EnderAura' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Frostbite' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Leap' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Speed' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Magnet' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Growth' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Detonate' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Backstabber' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Piercing' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Deflecting' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Bait' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Angler' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Abiding' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Disarm' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Archer' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Farmer' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Decapitation' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Dismantle' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Famine' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Spotlight' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Feast' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Updraft' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Lavawalker' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Doublestrike' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Timber' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Missile' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Critical' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Inflame' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Nightowl' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Headshot' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'ArrowStorm' registered successfully.
+[17:28:44] [ServerMain/INFO]: [SuperEnchants] All custom enchantments registered successfully!
+[17:28:45] [ServerMain/INFO]: Loaded 1290 recipes
+[17:28:45] [ServerMain/INFO]: Loaded 1399 advancements
+[17:28:46] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[17:28:46] [Server thread/INFO]: Loading properties
+[17:28:46] [Server thread/INFO]: This server is running Paper version 1.21.1-57-master@b483da4 (2024-09-01T18:09:05Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT)
+[17:28:46] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[17:28:46] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[17:28:46] [Server thread/INFO]: Using 4 threads for Netty based IO
+[17:28:46] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 1 worker threads, and population gen parallelism of 1 threads
+[17:28:47] [Server thread/INFO]: Default game type: SURVIVAL
+[17:28:47] [Server thread/INFO]: Generating keypair
+[17:28:47] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:28:47] [Server thread/INFO]: Using epoll channel type
+[17:28:47] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[17:28:47] [Server thread/INFO]: Paper: Using OpenSSL 3.0.x (Linux x86_64) cipher from Velocity.
+[17:28:47] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load plugin 'worldguard-bukkit-7.0.14-dist.jar' in folder 'plugins/.paper-remapped'
+org.bukkit.plugin.InvalidPluginException: Unsupported API version 1.21.5
+	at org.bukkit.craftbukkit.util.CraftMagicNumbers.checkSupported(CraftMagicNumbers.java:369) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:121) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:35) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:116) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:40) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:546) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:292) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1215) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:330) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:28:49] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loading 7 libraries... please wait
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/mysql/mysql-connector-j/9.2.0/mysql-connector-j-9.2.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/google/protobuf/protobuf-java/4.29.0/protobuf-java-4.29.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/mariadb/jdbc/mariadb-java-client/3.4.1/mariadb-java-client-3.4.1.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/github/waffle/waffle-jna/3.3.0/waffle-jna-3.3.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/slf4j/jcl-over-slf4j/2.0.7/jcl-over-slf4j-2.0.7.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/github/ben-manes/caffeine/caffeine/2.9.3/caffeine-2.9.3.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/xerial/sqlite-jdbc/3.46.1.0/sqlite-jdbc-3.46.1.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/h2database/h2/2.3.232/h2-2.3.232.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/zaxxer/HikariCP/6.2.1/HikariCP-6.2.1.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/redis/clients/jedis/5.2.0/jedis-5.2.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/apache/commons/commons-pool2/2.12.0/commons-pool2-2.12.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/org/json/json/20240303/json-20240303.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar
+[17:28:51] [Server thread/INFO]: [SpigotLibraryLoader] [UltimateTeams] Loaded library /workspaces/serverCJNG21/servidor_minecraft/libraries/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar
+[17:28:52] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[17:28:52] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.3.8+6939-7d32b45
+[17:28:56] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@105a1087]
+[17:28:56] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[17:28:56] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.3.0
+[17:28:56] [Server thread/INFO]: [AxVaults] Loading server plugin AxVaults v2.9.4
+[17:28:56] [Server thread/INFO]: [CustomEnchantments3] Loading server plugin CustomEnchantments3 v1.2.0-lite
+[17:28:56] [Server thread/INFO]: [Drugs] Loading server plugin Drugs v1.0
+[17:28:56] [Server thread/INFO]: [TerraformGenerator] Loading server plugin TerraformGenerator v24.1.0
+[17:28:56] [Server thread/INFO]: [ProtectionStones] Loading server plugin ProtectionStones v2.10.5
+[17:28:56] [Server thread/ERROR]: [ProtectionStones] Error initializing plugin 'ProtectionStones-2.10.5.jar' in folder 'plugins/.paper-remapped' (Is it up to date?)
+java.lang.NoClassDefFoundError: com/sk89q/worldguard/protection/flags/registry/FlagConflictException
+	at ProtectionStones-2.10.5.jar/dev.espi.protectionstones.ProtectionStones.onLoad(ProtectionStones.java:547) ~[ProtectionStones-2.10.5.jar:?]
+	at io.papermc.paper.plugin.storage.ServerPluginProviderStorage.processProvided(ServerPluginProviderStorage.java:59) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.storage.ServerPluginProviderStorage.processProvided(ServerPluginProviderStorage.java:18) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:39) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:40) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:546) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:292) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1215) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:330) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: com.sk89q.worldguard.protection.flags.registry.FlagConflictException
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 10 more
+[17:28:56] [Server thread/INFO]: [InstantRestock] Loading server plugin InstantRestock v2.4.4
+[17:28:56] [Server thread/INFO]: [SimplePlayerFreeze] Loading server plugin SimplePlayerFreeze v2.1.0
+[17:28:56] [Server thread/INFO]: [PlayerKits2] Loading server plugin PlayerKits2 v1.19.1
+[17:28:56] [Server thread/INFO]: [MilEnchants] Loading server plugin MilEnchants v1.0-SNAPSHOT
+[17:28:56] [Server thread/INFO]: [RealMines] Loading server plugin RealMines v1.8.7
+[17:28:56] [Server thread/INFO]: [Sit] Loading server plugin Sit v1.7.1
+[17:28:56] [Server thread/INFO]: [NametagEdit] Loading server plugin NametagEdit v4.5.23
+[17:28:56] [Server thread/INFO]: [SimpleScore] Loading server plugin SimpleScore v4.0.1
+[17:28:58] [Server thread/INFO]: [InvSee++] Loading server plugin InvSeePlusPlus v0.30.10
+[17:28:58] [Server thread/INFO]: [UltimateTeams] Loading server plugin UltimateTeams v4.6.2
+[17:28:58] [Server thread/INFO]: [SetHome] Loading server plugin SetHome v0.1
+[17:28:58] [Server thread/INFO]: [SuperEnchants] Loading server plugin SuperEnchants v2.6.1
+[17:28:58] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[17:28:58] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[17:28:58] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[17:28:58] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[17:28:58] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.8+6939-7d32b45
+[17:28:58] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[17:28:59] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[17:29:00] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21.PaperweightAdapter as the Bukkit adapter
+[17:29:02] [Server thread/INFO]: [TerraformGenerator] Enabling TerraformGenerator v24.1.0
+[17:29:02] [Server thread/INFO]: [TerraformGenerator] Custom Logger Initialized
+[17:29:03] [Server thread/INFO]: [TerraformGenerator] bStats Metrics enabled.
+[17:29:03] [Server thread/INFO]: [TerraformGenerator] Detected version: 1.21.1, number: 21.1
+[17:29:03] [Server thread/INFO]: [SuperEnchants] Enabling SuperEnchants v2.6.1
+[17:29:03] [Server thread/INFO]: [SuperEnchants] Loading SuperEnchants v2.6.1 by Aznos
+[17:29:03] [Server thread/INFO]: [SuperEnchants] -------------------------------------
+[17:29:03] [Server thread/INFO]: [SuperEnchants] If you'd like to support SuperEnchants and you find it useful, please consider donating at: https://buymeacoffee.com/aznos
+[17:29:03] [Server thread/INFO]: [SuperEnchants] -------------------------------------
+[17:29:03] [Server thread/INFO]: [SuperEnchants] Disregard any potential warnings above, they are not errors and your plugin will work as intended.
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/WARN]: Nag author(s): '[]' of 'SuperEnchants v2.6.1' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:03] [Server thread/INFO]: [SuperEnchants] [STDOUT] 
+[17:29:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_en.yml to plugins/SuperEnchants/lang_en.yml because lang_en.yml already exists.
+[17:29:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_de.yml to plugins/SuperEnchants/lang_de.yml because lang_de.yml already exists.
+[17:29:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_pt.yml to plugins/SuperEnchants/lang_pt.yml because lang_pt.yml already exists.
+[17:29:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_es.yml to plugins/SuperEnchants/lang_es.yml because lang_es.yml already exists.
+[17:29:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_fr.yml to plugins/SuperEnchants/lang_fr.yml because lang_fr.yml already exists.
+[17:29:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_nl.yml to plugins/SuperEnchants/lang_nl.yml because lang_nl.yml already exists.
+[17:29:04] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:29:04] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:29:04] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:29:04] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:29:04] [Server thread/INFO]: Preparing level "world"
+[17:29:06] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[17:29:08] [Server thread/INFO]: Time elapsed: 2402 ms
+[17:29:08] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[17:29:09] [Server thread/INFO]: Time elapsed: 513 ms
+[17:29:09] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[17:29:09] [Server thread/INFO]: Time elapsed: 475 ms
+[17:29:09] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[17:29:10] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[17:29:10] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.3.0
+[17:29:13] [Server thread/WARN]: [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+[17:29:13] [Server thread/WARN]: [Multiverse-Core] Original Location: X: 0 Y: 66 Z: 0 P: 0 Y: 0 
+[17:29:13] [Server thread/INFO]: [Multiverse-Core] New Spawn for 'world_nether' is located at: world_nether:0.00,128.00,0.00:0.00:0.00
+[17:29:15] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: multiverse-core [5.3.0]
+[17:29:15] [Server thread/INFO]: [Multiverse-Core] API service loaded!
+[17:29:15] [Server thread/INFO]: [Multiverse-Core] Version 5.3.0 (API v5.3) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
+[17:29:15] [Server thread/INFO]: [Multiverse-Core] Loving Multiverse-Core? Please consider supporting the project with a small donation: https://github.com/sponsors/Multiverse
+[17:29:15] [Server thread/INFO]: [AxVaults] Enabling AxVaults v2.9.4
+[17:29:16] [Server thread/INFO]: [AxVaults] Hooked into PlaceholderAPI!
+[17:29:18] [Server thread/INFO]: [AxVaults] Loaded plugin!
+[17:29:18] [Server thread/INFO]: [CustomEnchantments3] Enabling CustomEnchantments3 v1.2.0-lite
+[17:29:18] [Server thread/INFO]: [CustomEnchantments3] DataHolder Loaded
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] ChatEvent Loaded (Overrides Game Chat)
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] LootingEvent (Plots generation) Loaded
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] Maximum setting EXP: 540000
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] Loaded 0 PlayerData
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] Config.yml is up to date
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] [STDOUT] Invalid itemFlag name: HIDE_POTION_CONTENTS
+[17:29:19] [Server thread/WARN]: Nag author(s): '[JayMar921]' of 'CustomEnchantments3 v1.2.0-lite' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
+[17:29:19] [Server thread/ERROR]: Error occurred while enabling CustomEnchantments3 v1.2.0-lite (Is it up to date?)
+java.lang.NullPointerException: Cannot invoke "org.bukkit.inventory.ItemFlag.ordinal()" because "hideFlag" is null
+	at org.bukkit.craftbukkit.inventory.CraftMetaItem.getBitModifier(CraftMetaItem.java:1216) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.inventory.CraftMetaItem.addItemFlags(CraftMetaItem.java:1185) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at CustomEnchantments3.jar/me.jaymar.ce3.Data.CustomRecipe.loadItems(CustomRecipe.java:102) ~[CustomEnchantments3.jar:?]
+	at CustomEnchantments3.jar/me.jaymar.ce3.Data.CustomRecipe.loadRecipe(CustomRecipe.java:88) ~[CustomEnchantments3.jar:?]
+	at CustomEnchantments3.jar/me.jaymar.ce3.Data.CoreLoader.onLoad(CoreLoader.java:171) ~[CustomEnchantments3.jar:?]
+	at CustomEnchantments3.jar/me.jaymar.ce3.PluginCore.onEnable(PluginCore.java:10) ~[CustomEnchantments3.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:288) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:640) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:589) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:754) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:516) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:329) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1215) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:330) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:29:19] [Server thread/INFO]: [CustomEnchantments3] Disabling CustomEnchantments3 v1.2.0-lite
+[17:29:20] [Server thread/INFO]: [Drugs] Enabling Drugs v1.0
+[17:29:20] [Server thread/INFO]: [ProtectionStones] Enabling ProtectionStones v2.10.5
+[17:29:20] [Server thread/ERROR]: Error occurred while enabling ProtectionStones v2.10.5 (Is it up to date?)
+java.lang.NoClassDefFoundError: com/sk89q/worldguard/protection/flags/registry/FlagConflictException
+	at ProtectionStones-2.10.5.jar/dev.espi.protectionstones.ProtectionStones.onEnable(ProtectionStones.java:552) ~[ProtectionStones-2.10.5.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:288) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:640) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:589) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:754) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:516) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:329) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1215) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:330) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: com.sk89q.worldguard.protection.flags.registry.FlagConflictException
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 13 more
+[17:29:20] [Server thread/INFO]: [ProtectionStones] Disabling ProtectionStones v2.10.5
+[17:29:20] [Server thread/INFO]: [InstantRestock] Enabling InstantRestock v2.4.4
+[17:29:22] [Server thread/INFO]: [SimplePlayerFreeze] Enabling SimplePlayerFreeze v2.1.0
+[17:29:22] [Server thread/INFO]: true
+[17:29:22] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: spf [2.1.0]
+[17:29:22] [Server thread/INFO]: [PlayerKits2] Enabling PlayerKits2 v1.19.1
+[17:29:22] [Folia Async Scheduler Thread #0/INFO]: [InfiniteVillagerTrading] A new update is available!
+[17:29:23] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: playerkits [1.19.1]
+[17:29:23] [Server thread/INFO]: [PlayerKits²] Has been enabled! Version: 1.19.1
+[17:29:23] [Server thread/INFO]: [PlayerKits²] Thanks for using my plugin!   ~Ajneb97
+[17:29:23] [Server thread/INFO]: [MilEnchants] Enabling MilEnchants v1.0-SNAPSHOT
+[17:29:23] [Server thread/INFO]: [RealMines] Enabling RealMines v1.8.7
+[17:29:23] [Server thread/INFO]: [RealMines]    _____           ____  ____
+[17:29:23] [Server thread/INFO]: [RealMines]   | ___ \         | |  \/  (_)  Version: 1.8.7
+[17:29:23] [Server thread/INFO]: [RealMines]   | |_/ /___  __ _| | .  . |_ _ __   ___  ___
+[17:29:23] [Server thread/INFO]: [RealMines]   |    // _ \/ _` | | |\/| | | '_ \ / _ \/ __|
+[17:29:23] [Server thread/INFO]: [RealMines]   | |\ \  __/ (_| | | |  | | | | | |  __/\__ \
+[17:29:23] [Server thread/INFO]: [RealMines]   \_| \_\___|\__,_|_\_|  |_/_|_| |_|\___||___/
+[17:29:23] [Server thread/INFO]: [RealMines]                          Made by: JoseGamer_PT
+[17:29:25] [Server thread/INFO]: [RealMines] Loading Mines.
+[17:29:25] [Server thread/INFO]: [RealMines] Loaded 0 mines and 0 mine signs.
+[17:29:25] [Server thread/INFO]: [RealMines] Loaded 0 mine tasks.
+[17:29:25] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: realmines [1.8.7]
+[17:29:25] [Server thread/INFO]: [RealMines] Hooked onto PlaceholderAPI!
+[17:29:25] [Server thread/INFO]: [RealMines] Using FAWE/WorldEdit for block placement.
+[17:29:25] [Server thread/INFO]: [RealMines] Finished loading in 1.698 seconds.
+[17:29:25] [Server thread/INFO]: [RealMines] <------------------ RealMines v1.8.7 ------------------>
+[17:29:25] [Server thread/INFO]: [Sit] Enabling Sit v1.7.1
+[17:29:25] [Server thread/INFO]: [NametagEdit] Enabling NametagEdit v4.5.23
+[17:29:25] [Server thread/ERROR]: Error occurred while enabling NametagEdit v4.5.23 (Is it up to date?)
+java.lang.ExceptionInInitializerError: null
+	at NametagEdit.jar/com.nametagedit.plugin.packets.PacketWrapper.<clinit>(PacketWrapper.java:28) ~[NametagEdit.jar:?]
+	at NametagEdit.jar/com.nametagedit.plugin.NametagEdit.testCompat(NametagEdit.java:103) ~[NametagEdit.jar:?]
+	at NametagEdit.jar/com.nametagedit.plugin.NametagEdit.onEnable(NametagEdit.java:39) ~[NametagEdit.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:288) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:640) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:589) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:754) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:516) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:329) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1215) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:330) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+	at NametagEdit.jar/com.nametagedit.plugin.packets.PacketAccessor.<clinit>(PacketAccessor.java:15) ~[NametagEdit.jar:?]
+	... 15 more
+[17:29:25] [Server thread/INFO]: [NametagEdit] Disabling NametagEdit v4.5.23
+[17:29:25] [Server thread/ERROR]: Error occurred while disabling NametagEdit v4.5.23
+java.lang.NullPointerException: Cannot invoke "com.nametagedit.plugin.NametagManager.reset()" because "this.manager" is null
+	at NametagEdit.jar/com.nametagedit.plugin.NametagEdit.onDisable(NametagEdit.java:86) ~[NametagEdit.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:291) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:237) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugin(PaperPluginManagerImpl.java:114) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.plugin.SimplePluginManager.disablePlugin(SimplePluginManager.java:550) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:206) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-mojangapi-1.21.1-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:640) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:589) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:754) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:516) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:329) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1215) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:330) ~[paper-1.21.1.jar:1.21.1-57-b483da4]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:29:25] [Server thread/INFO]: [SimpleScore] Enabling SimpleScore v4.0.1
+[17:29:25] [Server thread/INFO]: [InvSee++] Enabling InvSeePlusPlus v0.30.10
+[17:29:25] [Server thread/INFO]: [InvSee++] Detected server software: Paper version 1.21.1
+[17:29:26] [Server thread/INFO]: [UltimateTeams] Enabling UltimateTeams v4.6.2
+[17:29:26] [Server thread/INFO]: [UltimateTeams] Initializing plugin config & locale files...
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized plugin config & locale files
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Initializing SQLite database connection...
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Database tables created
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized SQLite database connection
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Initializing commands...
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized commands
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Initializing events...
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized events
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Initializing teams...
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized teams
+[17:29:27] [Server thread/INFO]: -------------------------------------------
+[17:29:27] [Server thread/INFO]: UltimateTeams: PlaceholderAPI found!
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Initializing placeholderapi...
+[17:29:27] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: UltimateTeams [4.6.2]
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized placeholderapi
+[17:29:27] [Server thread/INFO]: UltimateTeams: External placeholders enabled!
+[17:29:27] [Server thread/INFO]: -------------------------------------------
+[17:29:27] [Server thread/INFO]: -------------------------------------------
+[17:29:27] [Server thread/INFO]: UltimateTeams: FloodgateApi not found/feature disabled!
+[17:29:27] [Server thread/INFO]: UltimateTeams: Bedrock support won't work!
+[17:29:27] [Server thread/INFO]: -------------------------------------------
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Initializing metrics...
+[17:29:27] [Server thread/INFO]: [UltimateTeams] Successfully initialized metrics
+[17:29:27] [Server thread/INFO]: [SetHome] Enabling SetHome v0.1
+[17:29:27] [Server thread/INFO]: [spark] Starting background profiler...
+[17:29:28] [Server thread/INFO]: [SuperEnchants] [STDOUT] Registering commands
+[17:29:28] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[17:29:28] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[17:29:28] [Server thread/INFO]: Done preparing level "world" (24.647s)
+[17:29:28] [Server thread/INFO]: Running delayed init tasks
+[17:29:28] [Server thread/INFO]: UltimateTeams: Cleared all outstanding team invites!
+[17:29:28] [Server thread/INFO]: Done (66.645s)! For help, type "help"
+[17:29:28] [Craft Scheduler Thread - 10 - Vault/INFO]: [Vault] Checking for Updates ... 
+[17:29:28] [Server thread/INFO]: Timings Reset
+[17:29:28] [Craft Scheduler Thread - 9 - UltimateTeams/INFO]: Loaded 0 teams!
+[17:29:28] [Craft Scheduler Thread - 6 - RealMines/INFO]: [RealMines] The plugin is updated to the latest version.
+[17:29:29] [Craft Scheduler Thread - 10 - Vault/INFO]: [Vault] No new version available
+[17:29:31] [Craft Scheduler Thread - 10 - AxVaults/INFO]: AxVaults » There is a new version of AxVaults available! (current: 2.9.4 | latest: 2.10.0)
+[17:29:50] [User Authenticator #0/INFO]: UUID of player Ignaciopvp13490 is a8313131-bc5b-3b7d-87ff-2635d7d34fb2
+[17:29:51] [Server thread/INFO]: Ignaciopvp13490 joined the game
+[17:29:52] [Server thread/INFO]: Ignaciopvp13490[/127.188.210.113:35145] logged in with entity id 21 at ([world]-0.5, 110.0, -7.5)
+[17:30:23] [Server thread/INFO]: Made Ignaciopvp13490 a server operator
+[17:30:31] [Server thread/INFO]: Ignaciopvp13490 issued server command: /gmc
+[17:30:38] [Server thread/INFO]: Ignaciopvp13490 issued server command: /gamemode creative
+[17:30:38] [Server thread/INFO]: [Ignaciopvp13490: Set own game mode to Creative Mode]
+[17:33:23] [Server thread/INFO]: Ignaciopvp13490 lost connection: Disconnected
+[17:33:23] [Server thread/INFO]: Ignaciopvp13490 left the game
+[17:33:30] [User Authenticator #1/INFO]: UUID of player scorpion123555 is 405e0ef6-4fb5-3663-b4f1-ebef3982dc45
+[17:33:31] [Server thread/INFO]: scorpion123555 joined the game
+[17:33:31] [Server thread/INFO]: scorpion123555[/127.188.210.113:47139] logged in with entity id 779 at ([world]110.32889936704221, 121.9375, 148.12979576186478)
+[17:33:41] [Server thread/INFO]: scorpion123555 issued server command: /gamemode creative
+[17:33:41] [Server thread/INFO]: [scorpion123555: Set own game mode to Creative Mode]
+[17:35:12] [Server thread/INFO]: scorpion123555 issued server command: /enchant scorpion123555 minecraft:frost_walker 90000
+[17:36:09] [Server thread/INFO]: scorpion123555 has made the advancement [Sweet Dreams]
+[17:38:07] [Server thread/INFO]: scorpion123555 issued server command: /drugs give cocaine CocaineSeed 900
+[17:38:43] [Server thread/INFO]: scorpion123555 has made the advancement [A Seedy Place]
+[17:39:28] [Server thread/INFO]: UltimateTeams: Cleared all outstanding team invites!
+[17:40:44] [Server thread/INFO]: scorpion123555 issued server command: /drugs give weed
+[17:40:53] [Server thread/INFO]: scorpion123555 issued server command: /drugs give weed Zippo
+[17:40:57] [Server thread/INFO]: scorpion123555 issued server command: /drugs give weed Zippo 1
+[17:41:09] [Server thread/INFO]: scorpion123555 issued server command: /drugs give weed Glue
+[17:41:12] [Server thread/INFO]: scorpion123555 issued server command: /drugs give weed Glue 1
+[17:43:23] [Server thread/INFO]: scorpion123555 issued server command: /xp set scorpion123555 90000000L
+[17:43:31] [Server thread/INFO]: scorpion123555 issued server command: /xp set scorpion123555 90000000
+[17:43:35] [Server thread/INFO]: scorpion123555 issued server command: /xp set scorpion123555 90000000 levels
+[17:43:35] [Server thread/INFO]: [scorpion123555: Set 90000000 experience levels on scorpion123555]
+[17:43:39] [Server thread/INFO]: scorpion123555 issued server command: /xp set scorpion123555 90000000 levels
+[17:43:39] [Server thread/INFO]: [scorpion123555: Set 90000000 experience levels on scorpion123555]
+[17:43:42] [Server thread/INFO]: scorpion123555 issued server command: /xp set scorpion123555 90000000 levels
+[17:43:42] [Server thread/INFO]: [scorpion123555: Set 90000000 experience levels on scorpion123555]
+[17:43:47] [Server thread/INFO]: scorpion123555 issued server command: /xp set scorpion123555 90000000 levels
+[17:43:47] [Server thread/INFO]: [scorpion123555: Set 90000000 experience levels on scorpion123555]
+[17:44:43] [Server thread/INFO]: scorpion123555 lost connection: Disconnected
+[17:44:43] [Server thread/INFO]: scorpion123555 left the game
+[17:49:28] [Server thread/INFO]: UltimateTeams: Cleared all outstanding team invites!
